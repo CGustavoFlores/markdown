@@ -1,0 +1,71 @@
+html {
+
+    box-sizing: border-box;
+}
+
+* {
+    box-sizing: inherit;
+}
+
+body {
+    color: black  ;
+    background: rgb(223, 219, 216);
+}
+
+.page {
+    max-width: 800px;
+    margin: 100px auto ;
+    padding: 0 40px;
+    font-family: Arial, Helvetica, sans-serif ;
+}
+
+.form-group {
+    border:  1px solid tomato;
+    margin: 20px 0;
+}
+
+label, input {
+    vertical-align: middle;
+
+}
+
+label, input:not([type="radio"],[type="checkbox"]) {
+    width: 100%;
+    display: block;
+}
+
+label {
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    color: rgba(23, 11, 192, 0.856);
+
+}
+
+
+textarea {
+    display: block;
+    width: 100%;
+    resize: vertical;
+}
+
+.help {
+    font-size: 12px;
+    margin-top: 10px;
+    color: gray;
+}
+
+button {
+    padding: 16px 60px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border: 1px solid;
+    background: yellow;
+    color: 333;
+    border-radius: 8px;
+    box-shadow: 1px 1px 3px rgba(0,0,0, 0.5);
+}
+
+button:hover {
+    background: goldenrod;
+}
